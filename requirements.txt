@@ -1,0 +1,14 @@
+# LibGraV Python 依赖
+# 注意：脚本使用 tree_sitter 0.20.x 的 Language(path, name) API，
+# 与 0.21+ 不兼容，请保持在 <0.21。
+
+tlsh>=0.2.0
+lizard>=1.18.0
+tree_sitter>=0.20.4,<0.21
+networkx>=3.2
+numpy>=1.24
+
+# 仅在启用 LLM 语义验证（semantic_verify.py）时需要
+torch>=2.0
+transformers>=4.40
+openai>=1.30
